@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="container mt-4">
+  <h2>Core Java MCQs</h2>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <p><strong>Q1.</strong> What is JVM?</p>
+    <input type="radio" name="q1" value="a"> Java Virtual Machine<br>
+    <input type="radio" name="q1" value="b"> Java Visual Model<br>
+    <input type="radio" name="q1" value="c"> Just Virtual Memory<br>
+
+    <p><strong>Q2.</strong> Which keyword is used to inherit a class in Java?</p>
+    <input type="radio" name="q2" value="a"> this<br>
+    <input type="radio" name="q2" value="b"> extends<br>
+    <input type="radio" name="q2" value="c"> super<br>
+
+    <p><strong>Q3.</strong> Which method is the entry point of Java program?</p>
+    <input type="radio" name="q3" value="a"> main()<br>
+    <input type="radio" name="q3" value="b"> start()<br>
+    <input type="radio" name="q3" value="c"> init()<br>
+
+    <p><strong>Q4.</strong> Which of these is a Java keyword?</p>
+    <input type="radio" name="q4" value="a"> interface<br>
+    <input type="radio" name="q4" value="b"> implements<br>
+    <input type="radio" name="q4" value="c"> both<br>
+
+    <p><strong>Q5.</strong> Which of these is used for comments in Java?</p>
+    <input type="radio" name="q5" value="a"> // single line<br>
+    <input type="radio" name="q5" value="b"> /* multi-line */<br>
+    <input type="radio" name="q5" value="c"> both<br>
+
+    <p><strong>Q6.</strong> Java is ___?</p>
+    <input type="radio" name="q6" value="a"> platform independent<br>
+    <input type="radio" name="q6" value="b"> platform dependent<br>
+    <input type="radio" name="q6" value="c"> none<br>
+
+    <p><strong>Q7.</strong> Which of these is not a primitive type?</p>
+    <input type="radio" name="q7" value="a"> int<br>
+    <input type="radio" name="q7" value="b"> String<br>
+    <input type="radio" name="q7" value="c"> boolean<br>
+
+    <p><strong>Q8.</strong> Which operator is used for comparison?</p>
+    <input type="radio" name="q8" value="a"> =<br>
+    <input type="radio" name="q8" value="b"> ==<br>
+    <input type="radio" name="q8" value="c"> !=<br>
+
+    <p><strong>Q9.</strong> What is the size of int in Java?</p>
+    <input type="radio" name="q9" value="a"> 2 bytes<br>
+    <input type="radio" name="q9" value="b"> 4 bytes<br>
+    <input type="radio" name="q9" value="c"> 8 bytes<br>
+
+    <p><strong>Q10.</strong> Which package is automatically imported?</p>
+    <input type="radio" name="q10" value="a"> java.lang<br>
+    <input type="radio" name="q10" value="b"> java.util<br>
+    <input type="radio" name="q10" value="c"> java.io<br>
+
+    <br>
+    <button type="submit" class="btn btn-primary">Submit Exam</button>
+  </form>
+
+  {% if score != None %}
+    <hr>
+    <h4>Your Score: {{ score }} / 10</h4>
+  {% endif %}
+</div>
+{% endblock %}

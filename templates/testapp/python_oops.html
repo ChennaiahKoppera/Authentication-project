@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="container mt-4">
+  <h2>OOP in Python Test</h2>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <p><strong>Q1.</strong> What is used to define a class in Python?</p>
+    <input type="radio" name="q1" value="a"> class<br>
+    <input type="radio" name="q1" value="b"> def<br>
+    <input type="radio" name="q1" value="c"> object<br>
+
+    <p><strong>Q2.</strong> Which method is the constructor?</p>
+    <input type="radio" name="q2" value="a"> __init__<br>
+    <input type="radio" name="q2" value="b"> __start__<br>
+    <input type="radio" name="q2" value="c"> __main__<br>
+
+    <p><strong>Q3.</strong> What refers to the current instance?</p>
+    <input type="radio" name="q3" value="a"> self<br>
+    <input type="radio" name="q3" value="b"> this<br>
+    <input type="radio" name="q3" value="c"> super<br>
+
+    <p><strong>Q4.</strong> Concept allowing same method name with different parameters?</p>
+    <input type="radio" name="q4" value="a"> Overloading<br>
+    <input type="radio" name="q4" value="b"> Overriding<br>
+    <input type="radio" name="q4" value="c"> Inheritance<br>
+
+    <p><strong>Q5.</strong> Keyword for inheritance in Python?</p>
+    <input type="radio" name="q5" value="a"> extends<br>
+    <input type="radio" name="q5" value="b"> class<br>
+    <input type="radio" name="q5" value="c"> (ParentClass) syntax<br>
+
+    <p><strong>Q6.</strong> Concept restricting direct data access?</p>
+    <input type="radio" name="q6" value="a"> Encapsulation<br>
+    <input type="radio" name="q6" value="b"> Polymorphism<br>
+    <input type="radio" name="q6" value="c"> Inheritance<br>
+
+    <p><strong>Q7.</strong> Method called when deleting an object?</p>
+    <input type="radio" name="q7" value="a"> __delete__<br>
+    <input type="radio" name="q7" value="b"> __del__<br>
+    <input type="radio" name="q7" value="c"> __destroy__<br>
+
+    <p><strong>Q8.</strong> Is multiple inheritance supported?</p>
+    <input type="radio" name="q8" value="a"> Yes<br>
+    <input type="radio" name="q8" value="b"> No<br>
+    <input type="radio" name="q8" value="c"> Only for interfaces<br>
+
+    <p><strong>Q9.</strong> Keyword to call parent constructor?</p>
+    <input type="radio" name="q9" value="a"> super()<br>
+    <input type="radio" name="q9" value="b"> this<br>
+    <input type="radio" name="q9" value="c"> base()<br>
+
+    <p><strong>Q10.</strong> Parent class of all classes?</p>
+    <input type="radio" name="q10" value="a"> object<br>
+    <input type="radio" name="q10" value="b"> Class<br>
+    <input type="radio" name="q10" value="c"> Parent<br>
+
+    <br>
+    <button type="submit" class="btn btn-success">Submit Test</button>
+  </form>
+
+  {% if score != None %}
+    <hr>
+    <h4>Your Score: {{ score }} / 10</h4>
+  {% endif %}
+</div>
+{% endblock %}

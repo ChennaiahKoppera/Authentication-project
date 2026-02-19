@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="container mt-4">
+  <h2>OOPs Concepts Test</h2>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <p><strong>Q1.</strong> Which concept allows one class to acquire the properties of another?</p>
+    <input type="radio" name="q1" value="a"> Encapsulation<br>
+    <input type="radio" name="q1" value="b"> Inheritance<br>
+    <input type="radio" name="q1" value="c"> Polymorphism<br>
+
+    <p><strong>Q2.</strong> Which OOP concept is achieved using method overriding?</p>
+    <input type="radio" name="q2" value="a"> Abstraction<br>
+    <input type="radio" name="q2" value="b"> Polymorphism<br>
+    <input type="radio" name="q2" value="c"> Encapsulation<br>
+
+    <p><strong>Q3.</strong> Data hiding is achieved by?</p>
+    <input type="radio" name="q3" value="a"> Abstraction<br>
+    <input type="radio" name="q3" value="b"> Encapsulation<br>
+    <input type="radio" name="q3" value="c"> Inheritance<br>
+
+    <p><strong>Q4.</strong> Which keyword is used to prevent inheritance of a class?</p>
+    <input type="radio" name="q4" value="a"> final<br>
+    <input type="radio" name="q4" value="b"> static<br>
+    <input type="radio" name="q4" value="c"> abstract<br>
+
+    <p><strong>Q5.</strong> Which concept allows the same method name with different parameters?</p>
+    <input type="radio" name="q5" value="a"> Overloading<br>
+    <input type="radio" name="q5" value="b"> Overriding<br>
+    <input type="radio" name="q5" value="c"> Inheritance<br>
+
+    <p><strong>Q6.</strong> Abstract class can have?</p>
+    <input type="radio" name="q6" value="a"> Only abstract methods<br>
+    <input type="radio" name="q6" value="b"> Both abstract and concrete methods<br>
+    <input type="radio" name="q6" value="c"> Only concrete methods<br>
+
+    <p><strong>Q7.</strong> Which OOP concept represents "real-world entities as objects"?</p>
+    <input type="radio" name="q7" value="a"> Polymorphism<br>
+    <input type="radio" name="q7" value="b"> Abstraction<br>
+    <input type="radio" name="q7" value="c"> Object Modeling<br>
+
+    <p><strong>Q8.</strong> Which keyword is used to refer current class instance?</p>
+    <input type="radio" name="q8" value="a"> this<br>
+    <input type="radio" name="q8" value="b"> super<br>
+    <input type="radio" name="q8" value="c"> self<br>
+
+    <p><strong>Q9.</strong> Which concept allows a subclass to access parent class constructor?</p>
+    <input type="radio" name="q9" value="a"> this<br>
+    <input type="radio" name="q9" value="b"> super<br>
+    <input type="radio" name="q9" value="c"> final<br>
+
+    <p><strong>Q10.</strong> Which OOP principle helps in reducing code redundancy?</p>
+    <input type="radio" name="q10" value="a"> Inheritance<br>
+    <input type="radio" name="q10" value="b"> Polymorphism<br>
+    <input type="radio" name="q10" value="c"> Encapsulation<br>
+
+    <br>
+    <button type="submit" class="btn btn-primary">Submit Test</button>
+  </form>
+
+  {% if score != None %}
+    <hr>
+    <h4>Your Score: {{ score }} / 10</h4>
+  {% endif %}
+</div>
+{% endblock %}

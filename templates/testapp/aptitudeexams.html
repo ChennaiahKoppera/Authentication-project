@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="jumbotron">
+  <div class="container text-center">
+    <h1>Welcome To Aptitude Exams</h1>
+
+    <ul class="list-group mt-4">
+      <li class="list-group-item">
+        <a href="{% url 'aptitude_core' %}">Core Aptitude Quiz</a>
+      </li>
+      <li class="list-group-item">
+        <a href="{% url 'aptitude_quant' %}">Quantitative Aptitude Quiz</a>
+      </li>
+      <li class="list-group-item">
+        <a href="{% url 'aptitude_reasoning' %}">Reasoning Quiz</a>
+      </li>
+    </ul>
+  </div>
+</div>
+{% endblock %}

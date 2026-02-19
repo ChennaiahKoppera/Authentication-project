@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="container mt-4">
+  <h2>Django MCQs</h2>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <p><strong>Q1.</strong> Django is written in?</p>
+    <input type="radio" name="q1" value="a"> Python<br>
+    <input type="radio" name="q1" value="b"> Java<br>
+    <input type="radio" name="q1" value="c"> PHP<br>
+
+    <p><strong>Q2.</strong> Command to create a project?</p>
+    <input type="radio" name="q2" value="a"> django-admin startproject<br>
+    <input type="radio" name="q2" value="b"> django-create project<br>
+    <input type="radio" name="q2" value="c"> django-init project<br>
+
+    <p><strong>Q3.</strong> Default database?</p>
+    <input type="radio" name="q3" value="a"> MySQL<br>
+    <input type="radio" name="q3" value="b"> SQLite<br>
+    <input type="radio" name="q3" value="c"> PostgreSQL<br>
+
+    <p><strong>Q4.</strong> URL patterns defined in?</p>
+    <input type="radio" name="q4" value="a"> urls.py<br>
+    <input type="radio" name="q4" value="b"> views.py<br>
+    <input type="radio" name="q4" value="c"> settings.py<br>
+
+    <p><strong>Q5.</strong> Function to render template?</p>
+    <input type="radio" name="q5" value="a"> render()<br>
+    <input type="radio" name="q5" value="b"> redirect()<br>
+    <input type="radio" name="q5" value="c"> HttpResponse()<br>
+
+    <p><strong>Q6.</strong> ORM stands for?</p>
+    <input type="radio" name="q6" value="a"> Object-Relational Mapping<br>
+    <input type="radio" name="q6" value="b"> Object-Relation Model<br>
+    <input type="radio" name="q6" value="c"> Open Relational Mapping<br>
+
+    <p><strong>Q7.</strong> Project settings in?</p>
+    <input type="radio" name="q7" value="a"> settings.py<br>
+    <input type="radio" name="q7" value="b"> urls.py<br>
+    <input type="radio" name="q7" value="c"> models.py<br>
+
+    <p><strong>Q8.</strong> Template language?</p>
+    <input type="radio" name="q8" value="a"> Jinja2<br>
+    <input type="radio" name="q8" value="b"> Django Template Language<br>
+    <input type="radio" name="q8" value="c"> HTML only<br>
+
+    <p><strong>Q9.</strong> Start development server?</p>
+    <input type="radio" name="q9" value="a"> python manage.py runserver<br>
+    <input type="radio" name="q9" value="b"> python manage.py startserver<br>
+    <input type="radio" name="q9" value="c"> python manage.py devserver<br>
+
+    <p><strong>Q10.</strong> Define database models in?</p>
+    <input type="radio" name="q10" value="a"> models.py<br>
+    <input type="radio" name="q10" value="b"> views.py<br>
+    <input type="radio" name="q10" value="c"> admin.py<br>
+
+    <br>
+    <button type="submit" class="btn btn-success">Submit Test</button>
+  </form>
+
+  {% if score != None %}
+    <hr>
+    <h4>Your Score: {{ score }} / 10</h4>
+  {% endif %}
+</div>
+{% endblock %}

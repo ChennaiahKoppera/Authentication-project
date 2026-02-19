@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="container mt-4">
+  <h2>Java Collections Quiz</h2>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <p><strong>Q1.</strong> Which interface is implemented by ArrayList?</p>
+    <input type="radio" name="q1" value="a"> Set<br>
+    <input type="radio" name="q1" value="b"> List<br>
+    <input type="radio" name="q1" value="c"> Map<br>
+
+    <p><strong>Q2.</strong> Which collection does not allow duplicates?</p>
+    <input type="radio" name="q2" value="a"> List<br>
+    <input type="radio" name="q2" value="b"> Set<br>
+    <input type="radio" name="q2" value="c"> Queue<br>
+
+    <p><strong>Q3.</strong> HashMap stores elements as?</p>
+    <input type="radio" name="q3" value="a"> Key-Value pairs<br>
+    <input type="radio" name="q3" value="b"> Single values<br>
+    <input type="radio" name="q3" value="c"> Objects only<br>
+
+    <p><strong>Q4.</strong> Which class implements Queue interface?</p>
+    <input type="radio" name="q4" value="a"> LinkedList<br>
+    <input type="radio" name="q4" value="b"> ArrayList<br>
+    <input type="radio" name="q4" value="c"> HashMap<br>
+
+    <p><strong>Q5.</strong> Vector is ___ synchronized?</p>
+    <input type="radio" name="q5" value="a"> thread-safe<br>
+    <input type="radio" name="q5" value="b"> not thread-safe<br>
+    <input type="radio" name="q5" value="c"> both<br>
+
+    <p><strong>Q6.</strong> Which interface supports random access?</p>
+    <input type="radio" name="q6" value="a"> List<br>
+    <input type="radio" name="q6" value="b"> Set<br>
+    <input type="radio" name="q6" value="c"> Map<br>
+
+    <p><strong>Q7.</strong> TreeSet maintains elements in?</p>
+    <input type="radio" name="q7" value="a"> Insertion order<br>
+    <input type="radio" name="q7" value="b"> Sorted order<br>
+    <input type="radio" name="q7" value="c"> Random order<br>
+
+    <p><strong>Q8.</strong> Which method removes all elements from collection?</p>
+    <input type="radio" name="q8" value="a"> removeAll()<br>
+    <input type="radio" name="q8" value="b"> clear()<br>
+    <input type="radio" name="q8" value="c"> delete()<br>
+
+    <p><strong>Q9.</strong> Which class provides synchronized list?</p>
+    <input type="radio" name="q9" value="a"> Collections.synchronizedList()<br>
+    <input type="radio" name="q9" value="b"> ArrayList<br>
+    <input type="radio" name="q9" value="c"> LinkedList<br>
+
+    <p><strong>Q10.</strong> Which collection allows null keys?</p>
+    <input type="radio" name="q10" value="a"> HashMap<br>
+    <input type="radio" name="q10" value="b"> TreeMap<br>
+    <input type="radio" name="q10" value="c"> HashSet<br>
+
+    <br>
+    <button type="submit" class="btn btn-primary">Submit Quiz</button>
+  </form>
+
+  {% if score != None %}
+    <hr>
+    <h4>Your Score: {{ score }} / 10</h4>
+  {% endif %}
+</div>
+{% endblock %}

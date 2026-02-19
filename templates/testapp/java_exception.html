@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="container mt-4">
+  <h2>Exception Handling Test</h2>
+
+  <form method="post">
+    {% csrf_token %}
+
+    <p><strong>Q1.</strong> Which keyword is used to handle exceptions in Java?</p>
+    <input type="radio" name="q1" value="a"> throw<br>
+    <input type="radio" name="q1" value="b"> throws<br>
+    <input type="radio" name="q1" value="c"> try-catch<br>
+
+    <p><strong>Q2.</strong> Which block is always executed whether exception occurs or not?</p>
+    <input type="radio" name="q2" value="a"> try<br>
+    <input type="radio" name="q2" value="b"> catch<br>
+    <input type="radio" name="q2" value="c"> finally<br>
+
+    <p><strong>Q3.</strong> Which exception is checked at compile-time?</p>
+    <input type="radio" name="q3" value="a"> IOException<br>
+    <input type="radio" name="q3" value="b"> NullPointerException<br>
+    <input type="radio" name="q3" value="c"> ArithmeticException<br>
+
+    <p><strong>Q4.</strong> Which exception is unchecked?</p>
+    <input type="radio" name="q4" value="a"> FileNotFoundException<br>
+    <input type="radio" name="q4" value="b"> ArrayIndexOutOfBoundsException<br>
+    <input type="radio" name="q4" value="c"> IOException<br>
+
+    <p><strong>Q5.</strong> Which keyword is used to explicitly throw an exception?</p>
+    <input type="radio" name="q5" value="a"> throw<br>
+    <input type="radio" name="q5" value="b"> throws<br>
+    <input type="radio" name="q5" value="c"> try<br>
+
+    <p><strong>Q6.</strong> Can multiple catch blocks be used for a single try block?</p>
+    <input type="radio" name="q6" value="a"> Yes<br>
+    <input type="radio" name="q6" value="b"> No<br>
+    <input type="radio" name="q6" value="c"> Only one<br>
+
+    <p><strong>Q7.</strong> Which is the parent class of all exceptions?</p>
+    <input type="radio" name="q7" value="a"> Throwable<br>
+    <input type="radio" name="q7" value="b"> Exception<br>
+    <input type="radio" name="q7" value="c"> Error<br>
+
+    <p><strong>Q8.</strong> Which exception occurs when dividing by zero?</p>
+    <input type="radio" name="q8" value="a"> ArithmeticException<br>
+    <input type="radio" name="q8" value="b"> NullPointerException<br>
+    <input type="radio" name="q8" value="c"> IOException<br>
+
+    <p><strong>Q9.</strong> Which block is used to define code that may throw an exception?</p>
+    <input type="radio" name="q9" value="a"> try<br>
+    <input type="radio" name="q9" value="b"> catch<br>
+    <input type="radio" name="q9" value="c"> finally<br>
+
+    <p><strong>Q10.</strong> Which keyword declares that a method might throw an exception?</p>
+    <input type="radio" name="q10" value="a"> throw<br>
+    <input type="radio" name="q10" value="b"> throws<br>
+    <input type="radio" name="q10" value="c"> try<br>
+
+    <br>
+    <button type="submit" class="btn btn-primary">Submit Test</button>
+  </form>
+
+  {% if score != None %}
+    <hr>
+    <h4>Your Score: {{ score }} / 10</h4>
+  {% endif %}
+</div>
+{% endblock %}

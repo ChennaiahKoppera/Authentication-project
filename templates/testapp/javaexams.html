@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block body_block %}
+<div class="jumbotron">
+  <div class="container text-center">
+    <h1>Welcome To Java Exams</h1>
+
+    <ul class="list-group mt-4">
+      <li class="list-group-item">
+        <a href="{% url 'java_core' %}">Core Java MCQs</a>
+      </li>
+      <li class="list-group-item">
+        <a href="{% url 'java_oops' %}">OOPs Concepts Test</a>
+      </li>
+      <li class="list-group-item">
+        <a href="{% url 'java_collections' %}">Java Collections Quiz</a>
+      </li>
+      <li class="list-group-item">
+        <a href="{% url 'java_exception' %}">Exception Handling Test</a>
+      </li>
+    </ul>
+  </div>
+</div>
+{% endblock %}
+
